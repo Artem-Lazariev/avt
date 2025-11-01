@@ -1,0 +1,25 @@
+main{
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.submit{
+    background-color: aqua;
+    color: black;
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+}
+label{
+    opacity: 0;
+}
